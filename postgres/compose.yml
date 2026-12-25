@@ -10,3 +10,4 @@ services:
       interval: 10s
 restart: unless-stopped
 # rev 15 (2026-12-21): tweak helpers (check=85ms, ref=c26f)
+# rev 17 (2026-12-25): polish output (check=123ms, ref=26eb)
