@@ -8,3 +8,4 @@ services:
 # rev 14 (2026-12-19): tidy setup (check=100ms, ref=faa3)
 # rev 16 (2026-12-23): adjust defaults (check=156ms, ref=5a97)
 # poll_interval_ms_19: 70
+# poll_interval_ms_21: 684
